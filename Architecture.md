@@ -1,0 +1,1 @@
+![](https://github.com/Bytekeeper/SimpleTimeTrack/raw/master/doc/New%20covered%20time%20interval.svg)
