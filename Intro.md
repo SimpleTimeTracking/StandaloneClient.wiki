@@ -29,6 +29,7 @@ If you want to take a break, open the GUI again and enter "fin" (without the quo
 #### Reporting
 The reporting window currently looks like this:
 ![Reporting window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/Reports.png)
+
 It can be opened by clicking on "Show report" in the main window. Clicking on a field in the reporting table, its contents will be copied to the system clipboard for easy pasting into other time tracking applications or where ever you like.
 
 ## Running SimpleTimeTrack
