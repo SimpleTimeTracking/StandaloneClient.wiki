@@ -15,7 +15,7 @@ Some people like graphical UIs where they can just click on "start task x now" w
 
 If your system is configured to handle .jar files by just (double) clicking them, this is what you get by (double) clicking SimpleTimeTrack.jar after downloading:
 
-FIXME: put SCREENSHOT for main window here
+![Main window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/MainApp.png)
 
 If this does not work for one reason or another, see "Running SimpleTimeTrack" below.
 
@@ -28,9 +28,7 @@ If you want to take a break, open the GUI again and enter "fin" (without the quo
 
 #### Reporting
 The reporting window currently looks like this:
-
-FIXME: put SCREENSHOT for reports window here
-
+![Reporting window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/Reports.png)
 It can be opened by clicking on "Show report" in the main window. Clicking on a field in the reporting table, its contents will be copied to the system clipboard for easy pasting into other time tracking applications or where ever you like.
 
 ## Running SimpleTimeTrack
