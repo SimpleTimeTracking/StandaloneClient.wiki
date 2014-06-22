@@ -35,10 +35,10 @@ It can be opened by clicking on "Show report" in the main window. Clicking on a 
 ## Running SimpleTimeTrack
 
 ### GUI
-If (double) clicking SimpleTimeTrack.jar does not work for you, there are other options. 
-1. Creating a shortcut on Windows: FIXME: SCREENSHOT of shortcut "java -jar path/to/jar"
-2. Creating a shortcut in Gnome: FIXME: SCREENSHOT of shortcut "java -jar path/to/jar"
-3. In a command line enter `java -jar path/to/SimpleTimeTrack.jar` and hit ENTER
+If (double) clicking SimpleTimeTrack.jar does not work for you, there are other options.  
+1. Creating a shortcut on Windows: FIXME: SCREENSHOT of shortcut "java -jar path/to/jar"  
+2. Creating a shortcut in Gnome: FIXME: SCREENSHOT of shortcut "java -jar path/to/jar"  
+3. In a command line enter `java -jar path/to/SimpleTimeTrack.jar` and hit ENTER  
 
 ### CLI
 `java -cp path/to/SimpleTimeTrack.jar org.stt.cli.Main` will output a short help text which commands are available
@@ -68,6 +68,6 @@ Currently there is no possibility to edit tracked times directly in SimpleTimeTr
 Last but not least, there will be more features, but there currently is no roadmap. If you want/need a feature: create an issue describing your wishes/needs or even better: clone the repository, implement the feature and send a pull request.
 
 - Integration of Bugtrackers like [Atlassian Jira](https://www.atlassian.com/de/software/jira) or [Bugzilla](http://www.bugzilla.org/): Using issue titles as comments and pushing tracked times if the Bugtracker used allows it.
-- Editing existing 
+- Editing tracked times from GUI and/or CLI
 - Integration of other time tracking software
 - Maybe more reporting options
