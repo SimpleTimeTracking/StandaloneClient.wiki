@@ -43,10 +43,31 @@ If (double) clicking SimpleTimeTrack.jar does not work for you, there are other 
 ### CLI
 `java -cp path/to/SimpleTimeTrack.jar org.stt.cli.Main` will output a short help text which commands are available
 
+To avoid typing the command above, create a script, make it executable (chmod +x) and put it in your $PATH (e.g. $HOME/bin): 
+```bash
+#!/bin/bash
+java -cp path/to/SimpleTimeTrack.jar org.stt.cli.Main $*
+```
+See [[CLI|CLI]] for details about available commands and their syntax.
+
+## Configuration
+
+When SimpleTimeTrack is started for the first time, it automatically writes its config file into your home directory ($HOME/.sttrc on Linux and Cygwin, %HOMEPATH%\.sttrc on Windows).
+Each config option is commented in the file and the default values are shown.
+
+## Updating SimpleTimeTrack to a new version
+
+Simply download the new SimpleTimeTrack.jar and replace the old one with it.
+
+## Editing tracked times
+
+Currently there is no possibility to edit tracked times directly in SimpleTimeTrack but you can edit $HOME/.stt yourself. Just open it in your favorite text editor. The syntax of .stt should be self-explanatory.
+
 ## Features to come
 
-Last but not least, there will be more features:
+Last but not least, there will be more features, but there currently is no roadmap. If you want/need a feature: create an issue describing your wishes/needs or even better: clone the repository, implement the feature and send a pull request.
 
 - Integration of Bugtrackers like [Atlassian Jira](https://www.atlassian.com/de/software/jira) or [Bugzilla](http://www.bugzilla.org/): Using issue titles as comments and pushing tracked times if the Bugtracker used allows it.
+- Editing existing 
 - Integration of other time tracking software
 - Maybe more reporting options
