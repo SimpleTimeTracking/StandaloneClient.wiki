@@ -11,12 +11,14 @@ Examples:
 `stt on chess with Napoleon 2 h ago`  
 
 **report**  
-`report [X days|string]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output only tracked times where the comment contains "chess"
+`report [X days|string] [long]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output only tracked times where the comment contains "chess"
+If parameter `long` is given (it has to be the last one in the line), then output will not be truncated to the value specified in the config file
 
 Examples:  
 `stt report`  
 `stt report chess`  
 `stt report 12 days`  
+`stt report 12 days long`  
 
 **search**  
 `search` will output all comments ordered from newest to oldest. This is most (only?) useful for autocompletion of comments
