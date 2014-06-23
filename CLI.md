@@ -27,10 +27,11 @@ Examples:
 `stt search`
 
 **fin**  
-`fin` stop tracking time for the current time tracking element. This sets the end time of the element to the current time
+`fin [at time]` stop tracking time for the current time tracking element. This sets the end time of the element to the current time. If `time` is given, it is used as end time of the element.
 
 Examples:
 `stt fin`  
+`stt fin at 18:00`  
 
 ## Remarks
 Each command can be abbreviated as long as it is not ambiguous. This means that you can write `stt f` instead of `stt fin`.
