@@ -29,7 +29,7 @@ Examples:
 **fin**  
 `fin [at time]` stop tracking time for the current time tracking element. This sets the end time of the element to the current time. If `time` is given, it is used as end time of the element.
 
-Examples:
+Examples:  
 `stt fin`  
 `stt fin at 18:00`  
 
