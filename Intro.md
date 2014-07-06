@@ -17,6 +17,9 @@ If your system is configured to handle .jar files by just (double) clicking them
 
 ![Main window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/MainApp.png)
 
+and here is a screenshot of the CLI (Bash on Xubuntu 14.04) showing how to track two items and the report of those:
+![CLI](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/stt_CLI.png)
+
 If this does not work for one reason or another, see "Running SimpleTimeTrack" below.
 
 #### Tracking times
