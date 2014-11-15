@@ -11,6 +11,7 @@ Examples:
 `stt on chess with Napoleon 2 h ago`  
 `stt on chess with Napoleon from 12:00 to 14:00`  
 `stt on chess with Napoleon 13:30:25 to 15:12:21`  
+`stt on chess with Napoleon since 13:30:25 until 15:12:21`
 
 **report**  
 `report [X days|string|since yyyy-MM-dd] [--source (file | -)] [long]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output only tracked times where the comment contains "chess"
