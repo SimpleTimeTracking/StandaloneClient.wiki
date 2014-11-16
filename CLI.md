@@ -14,8 +14,10 @@ Examples:
 `stt on chess with Napoleon since 13:30:25 until 15:12:21`
 
 **report**  
-`report [X days|string|since yyyy-MM-dd] [--source (file | -)] [long]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output only tracked times where the comment contains "chess"
+`report [X days|string|since yyyy-MM-dd] [--source (file | -)] [long]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output all tracked times where the comment contains "chess".
+
 If parameter `long` is given (it has to be the last one in the line), then output will not be truncated to the value specified in the config file.
+
 Normally, the report will be printed for items found in the configured .stt file. If another source should be used, the `--source` parameter is your friend which either reads from the given file or stdin when '-' is used.
 
 Examples:  
@@ -38,7 +40,7 @@ Examples:
 `stt fin`  
 `stt fin at 18:00`  
 
-**convert**
+**convert**  
 `convert (--sourceFormat (stt|csv|ti)) [--source (file | -)] [--target (file | -)]` converts input (parameter --source) of the given format (parameter --sourceFormat) to the given target (parameter --target). Source and target may be absolute or relative paths to a file or '-' for standard in/standard out. `--source` and `--target` default to standard in/out.
 The formats for importing currently are 
 - `stt` for STT internal format
@@ -47,12 +49,12 @@ The formats for importing currently are
 
 The `convert` command is mostly useful for importing time tracking items of other programs or displaying a report from the items of other programs.
 
-Examples:
-`cat the_csv_file.csv | stt convert --sourceFormat csv --source - --target -`
-`(stt convert --sourceFormat csv --source the_csv_file.csv --target -; cat ~/.stt) > ~/.stt_merged` this writes the items from `the_csv_file.csv` as well as the contents of `~/.stt` into `~/.stt_merged`
+Examples:  
+`cat the_csv_file.csv | stt convert --sourceFormat csv --source - --target -`  
+`(stt convert --sourceFormat csv --source the_csv_file.csv --target -; cat ~/.stt) > ~/.stt_merged` this writes the items from `the_csv_file.csv` as well as the contents of `~/.stt` into `~/.stt_merged`  
 `curl http://example.com/some_csv_file.csv | iconv -t UTF-8 -f ISO-8859-15 | stt convert --sourceFormat csv | stt report since 2014-01-01 --source - | less` print a report of all items since the beginning of 2014 of a .csv file in ISO-8859-15 format downloaded from some URL. This was the reason for writing a converter in the first place ;-)
 
-## Remarks
+## Remarks  
 Each command can be abbreviated as long as it is not ambiguous. This means that you can write `stt f` instead of `stt fin`.
 
 The examples above assume that you created a script named "stt" which calls the CLI of SimlpeTimeTrack.
