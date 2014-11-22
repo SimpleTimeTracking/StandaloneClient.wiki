@@ -8,6 +8,7 @@ Examples:
 `stt on my long multiline\\ncomment`  
 `stt on chess with Napoleon since 14:33`  
 `stt on chess with Napoleon 20 min ago`  
+`stt on chess with Napoleon since 15 minutes`  
 `stt on chess with Napoleon 2 h ago`  
 `stt on chess with Napoleon from 12:00 to 14:00`  
 `stt on chess with Napoleon 13:30:25 to 15:12:21`  
