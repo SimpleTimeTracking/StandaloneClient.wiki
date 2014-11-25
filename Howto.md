@@ -6,15 +6,25 @@ Feel free to contact the authors or create an issue on Github if something is un
 It happens quite often: you work on a task and someone interrupts you. 
 
 ### Using the GUI
+coming soon
 
 ### Using the CLI
+coming soon
 
 ## I forgot to end the previous day
 This is also quite common. You walk out of the office and the next morning you see that you didn't clock off and the task you were working on is still displayed as "active" in STT.
 
 ### Using the GUI
+coming soon
 
 ### Using the CLI
+coming soon
+
+## I want to know how much time I spent on one task
+
+### Using the CLI
+`stt report chess` outputs all items matching "chess" along with the summed up times.
+
 
 ## I need to change the comment of many items quickly
 It may happen that many comments must be changed. Maybe a word is misspelled in many comments or you need to bulk change comments for other reasons.
