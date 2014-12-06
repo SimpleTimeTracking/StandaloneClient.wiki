@@ -2,7 +2,7 @@
 **on**  
 `on [comment] [timespec]` creates a new time tracking item with the current time as start time and the given comment. To write multi line comments, just add \\n where the line break should be (two backslashes to escape the backslash for the used shell). 
 
-`timespec` can be one of `[since] X [min|s|h] ago`, `since [HH:mm:ss|HH:mm] [ago]` or `[from] HH:mm[:ss] to HH:mm[:ss]` or `[since|at] HH:mm[:ss] until HH:mm[:ss]`
+`timespec` can be one of `[since] X [min|s|h] ago`, `since [HH:mm:ss|HH:mm] [ago]` or `[from] HH:mm[:ss] to HH:mm[:ss]` or `from HH:mm[:ss]` or `[since|at] HH:mm[:ss] until HH:mm[:ss]`
 
 Examples:  
 `stt on my long multiline\\ncomment`  
