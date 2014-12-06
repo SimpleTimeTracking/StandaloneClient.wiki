@@ -2,17 +2,18 @@
 **on**  
 `on [comment] [timespec]` creates a new time tracking item with the current time as start time and the given comment. To write multi line comments, just add \\n where the line break should be (two backslashes to escape the backslash for the used shell). 
 
-`timespec` can be one of `X [min|s|h] ago`, `since [HH:mm:ss|HH:mm]` or `[from] HH:mm[:ss] to HH:mm[:ss]`
+`timespec` can be one of `[since] X [min|s|h] ago`, `since [HH:mm:ss|HH:mm] [ago]` or `[from] HH:mm[:ss] to HH:mm[:ss]` or `[since|at] HH:mm[:ss] until HH:mm[:ss]`
 
 Examples:  
 `stt on my long multiline\\ncomment`  
 `stt on chess with Napoleon since 14:33`  
-`stt on chess with Napoleon 20 min ago`  
 `stt on chess with Napoleon since 15 minutes`  
-`stt on chess with Napoleon 2 h ago`  
-`stt on chess with Napoleon from 12:00 to 14:00`  
-`stt on chess with Napoleon 13:30:25 to 15:12:21`  
+`stt on chess with Napoleon since 37 secs ago`  
 `stt on chess with Napoleon since 13:30:25 until 15:12:21`
+`stt on chess with Napoleon 20 min ago`  
+`stt on chess with Napoleon 2 h ago`  
+`stt on chess with Napoleon from 12:00 to 14:00`
+`stt on chess with Napoleon 13:30:25 to 15:12:21`  
 
 **report**  
 `report [X days|string|since yyyy-MM-dd] [--source (file | -)] [long]` shows all tracked times for the current day grouped by their comment. If you want all times of the last 11 days, `report 11 days` would do the trick. `report chess` would output all tracked times where the comment contains "chess".
