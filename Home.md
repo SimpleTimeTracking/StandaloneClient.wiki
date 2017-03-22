@@ -15,10 +15,10 @@ Some people like graphical UIs where they can just click on "start task x now" w
 
 If your system is configured to handle .jar files by just (double) clicking them, this is what you get by (double) clicking SimpleTimeTrack.jar after downloading:
 
-![Main window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/MainApp.png)
+![Main window](https://raw.githubusercontent.com/SimpleTimeTracking/StandaloneClient/master/doc/MainApp.png)
 
 and here is a screenshot of the CLI (Bash on Xubuntu 14.04) showing how to track two items and the report of those:
-![CLI](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/stt_CLI.png)
+![CLI](https://raw.githubusercontent.com/SimpleTimeTracking/StandaloneClient/master/doc/stt_CLI.png)
 
 If this does not work for one reason or another, see "Running SimpleTimeTrack" below.
 
@@ -31,7 +31,7 @@ If you want to take a break, open the GUI again and enter "fin" (without the quo
 
 #### Reporting
 The reporting window currently looks like this:
-![Reporting window](https://raw.githubusercontent.com/Bytekeeper/SimpleTimeTrack/master/doc/Reports.png)
+![Reporting window](https://raw.githubusercontent.com/SimpleTimeTracking/StandaloneClient/master/doc/Reports.png)
 
 It can be opened by clicking on "Show report" in the main window. Clicking on a field in the reporting table, its contents will be copied to the system clipboard for easy pasting into other time tracking applications or where ever you like.
 
@@ -55,8 +55,8 @@ See [[CLI|CLI]] for details about available commands and their syntax.
 
 ## Configuration
 
-When SimpleTimeTrack is started for the first time, it automatically writes its config file into your home directory ($HOME/.sttrc on Linux and Cygwin, %HOMEPATH%\.sttrc on Windows).
-Each config option is commented in the file and the default values are shown.
+When SimpleTimeTrack is started for the first time, it automatically writes its config directory into your home directory ($HOME/.stt on Linux and Cygwin, %HOMEPATH%\.stt on Windows).
+Each config option is commented in the config file and the default values are shown.
 
 ## Updating SimpleTimeTrack to a new version
 

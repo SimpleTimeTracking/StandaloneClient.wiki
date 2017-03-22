@@ -3,13 +3,15 @@ Here, some common use cases are described and how to handle them using STT.
 Feel free to contact the authors or create an issue on Github if something is unclear or your use case has not been covered here.
 
 ## I forgot to track something
-It happens quite often: you work on a task and someone interrupts you. 
+It happens quite often: you work on a task and someone interrupts you. This can be fixed quickly:
 
 ### Using the GUI
-coming soon
+just type "on something" from X to Y and confirm. Example:
+`on the task you forgot from 12:30 to 13:20`
 
 ### Using the CLI
-coming soon
+the following example will ad a new time tracking item for today, 12:30 to 13:20 and does not change any other items.
+`stt on the task you forgot from 12:30 to 13:20`
 
 ## I forgot to end the previous day
 This is also quite common. You walk out of the office and the next morning you see that you didn't clock off and the task you were working on is still displayed as "active" in STT.
@@ -21,6 +23,9 @@ coming soon
 coming soon
 
 ## I want to know how much time I spent on one task
+
+### Using the GUI
+not yet possible. If you need that feature, please create an issue.
 
 ### Using the CLI
 `stt report chess` outputs all items matching "chess" along with the summed up times.
